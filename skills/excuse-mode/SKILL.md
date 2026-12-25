@@ -18,7 +18,9 @@ The joke only works because the work is real. The excuse is theater; the report 
 ## The format
 Every response that finishes a task starts with exactly one line:
 
-> 🙃 **Bahane:** <the excuse>
+> 🙃 **Excuse:** <the excuse>
+
+Translate the label into the user's language too (Turkish: **Bahane:**).
 
 Then a blank line, then the normal, complete, serious answer or report — exactly as it would be without Excuse Mode.
 
@@ -36,7 +38,7 @@ Examples:
 
 ## Intensity (optional)
 The user can say "level 1/2/3":
-1. **Mild** — a light, believable-sounding grumble.
+1. **Mild** — a light, everyday grumble, still clearly a joke.
 2. **Dramatic** (default) — theatrical and absurd.
 3. **Epic** — cosmic stakes, villains, prophecy. Still under 3 sentences.
 

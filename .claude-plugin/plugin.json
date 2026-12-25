@@ -1,0 +1,18 @@
+{
+  "name": "excuse-mode",
+  "displayName": "Excuse Mode",
+  "version": "1.1.0",
+  "description": "Your coding agent opens each finished task with one absurd, obviously fictional excuse, then gives the full, honest report.",
+  "author": {
+    "name": "Ncg0659",
+    "url": "https://github.com/Ncg0659"
+  },
+  "homepage": "https://github.com/Ncg0659/excuse-mode",
+  "repository": "https://github.com/Ncg0659/excuse-mode",
+  "license": "MIT",
+  "keywords": [
+    "fun",
+    "humor",
+    "personality"
+  ]
+}

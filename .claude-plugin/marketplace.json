@@ -1,0 +1,15 @@
+{
+  "name": "excuse-mode",
+  "owner": {
+    "name": "Ncg0659",
+    "url": "https://github.com/Ncg0659"
+  },
+  "description": "Your coding agent opens each finished task with one absurd, obviously fictional excuse, then gives the full, honest report.",
+  "plugins": [
+    {
+      "name": "excuse-mode",
+      "source": "./",
+      "description": "Your coding agent opens each finished task with one absurd, obviously fictional excuse, then gives the full, honest report."
+    }
+  ]
+}
